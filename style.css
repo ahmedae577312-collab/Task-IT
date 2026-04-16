@@ -1,0 +1,57 @@
+body { font-family: sans-serif; background-color: #f4f4f4; margin: 0; text-align: center; }
+header { background: #2c3e50; color: white; padding: 20px; }
+nav { background: #34495e; padding: 10px; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #1abc9c; }
+table { width: 80%; margin: 20px auto; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #ddd; padding: 12px; }
+th { background: #1abc9c; color: white; }
+form { background: white; width: 400px; margin: 20px auto; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+input, textarea { width: 90%; margin-bottom: 15px; padding: 10px; border: 1px solid #ccc; }
+button { background: #1abc9c; color: white; border: none; padding: 10px; width: 100%; cursor: pointer; }
+button:hover { background: #16a085; }* تنسيق صفحة الكورسات بنظام الكروت */
+}* تنسيق الصفحة بالكامل عشان الكروت تيجي في النص */
+.courses-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* بيجيب الكروت في نص العرض */
+    justify-content: center; /* بيجيب الكروت في نص الطول */
+    padding: 40px 20px;
+    background: #1a1a2e; /* لون خلفية كحلي غامق جداً عشان الألوان تنطق */
+    min-height: 100vh;
+}
+
+/* تنسيق الكارت بالألوان الجديدة */
+.course-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* لون بنفسجي مبهج ومتدرج */
+    border-radius: 15px;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    margin-bottom: 20px;
+    color: white; /* لون الكتابة أبيض عشان يبان على البنفسجي */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* ظل عشان الكارت يبان بارز */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* تنسيق الصفوف جوه الكارت */
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-row:last-child {
+    border-bottom: none;
+}
+
+/* تلوين العناوين الجانبية */
+.card-row strong {
+    color: #ffd700; /* لون ذهبي للكلمات زي COURSE و INSTRUCTOR */
+    font-size: 14px;
+}
+
+.card-row span {
+    font-weight: bold;
+    font-size: 16px;
